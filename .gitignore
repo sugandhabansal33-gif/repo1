@@ -10,13 +10,16 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
-*.local
+*.local 
+.env
+.env.*
+!.env.example
 
 # Editor directories and files
 .vscode/*
-!.vscode/extensions.json
+!.vscode/extensions.json 
 .idea
-.DS_Store
+.DS_Store 
 *.suo
 *.ntvs*
 *.njsproj
