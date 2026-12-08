@@ -1,0 +1,45 @@
+files in notes app :
+App.jsx,Home.jsx,index.css,Main.jsx,Notes.jsx,Protected.jsx,Session.jsx,SignIn.jsx,SignUp.jsx,supabaseClient.jsx,useAuthStore.jsx,
+useNotesStore.jsx,useStudentStore.jsx
+
+whats the need of those files?
+
+App.jsx: main application component.
+Home.jsx: home page with logo sign and signin signup option .
+index.css: styling.
+Main.jsx: application entry point where all imports go.
+Protected.jsx: protects certain routes from unauthorized access.
+Notes.jsx: allows users to use notes section by adding,viewing etc.
+Session.jsx: handles session related.
+Checking the current user session.
+Maintaining authentication status.
+Checking whether the user is logged in.
+SignIn.jsx: handles signin login page.
+SignUp.jsx: registration page.
+supabaseClient.js : Connects our React application with Supabase.
+useAuthStore.jsx : Manages authentication-related global state using Zustand.
+useNotesStore.jsx : Manages notes-related global state using Zustand.
+useStudentStore.jsx : Manages student-related global state.
+student info,student records, add,update or retrieve student data.
+
+describe whats written there in each file??
+
+App.jsx : App.jsx is the main component that manages the structure of the application and connects different pages using routing.
+Home.jsx : Home.jsx is responsible for displaying the home page of our application.
+index.css : index.css contains the CSS used to design and style our application.
+Main.jsx : renders the app component 
+Notes.jsx : notes sections, allows user to interact with notes
+Protected.jsx : Protected.jsx is used to implement protected routing. 
+It checks whether the user is authenticated before allowing access to a particular page.
+Session.jsx : Session.jsx handles session-related operations and helps maintain the user's authentication state.
+SignIn.jsx : allows user to login
+SignUp.jsx : allows user to register
+supabaseClient.js : we use supabase for autmanages globhentication and database operations
+it creates connection btw our notes and supabase backend.
+useAuthStore.jsx: manages global authentication using zustand.
+useNotesStore.jsx: manages global state using zustand.
+useStudentStore.jsx : useStudentStore.jsx is used to manage student-related data globally using Zustand.
+
+FLOW OF COMPLETE SYSTEM :
+Main.jsx > App.jsx > SignUp.jsx/SignIn.jsx > supabaseClient.js > useAuthStore.jsx
+>   Protected.jsx > Home.jsx/Notes.jsx > useNotesStore.JSX 
